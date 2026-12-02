@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Piece 3: Glow Pouch
+title: "Piece 3: Glow Pouch"
 subtitle: My most complex piece from the Glow Kit
 author: Gianluca Bocanegra
 ---
