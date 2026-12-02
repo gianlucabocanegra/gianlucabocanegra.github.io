@@ -29,7 +29,7 @@ For this piece I made a felt pouch with a LilyPad USB Plus on the felt. If you s
 
 ## Paper prototype
 
-I printed it out to make sure everything I was in the right direction. Red lines are + and blue lines are −. The pin map is on the right.
+I printed it out so that I have it with me as a guide. Red lines are + and blue lines are −. The pin map is on the right.
 
 ![Paper prototype](/assets/img/piece3-prototype.jpg)
 
