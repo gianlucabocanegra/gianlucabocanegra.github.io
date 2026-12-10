@@ -27,7 +27,7 @@ This is my second piece for the Glow Kit I'm doing for my final project. It is a
 
 ## Paper prototype
 
-Here it is my paper prototype. Red lines are + and blue lines are −. The left side is the front and the right side is the back with the battery holder. 
+Here it is my paper prototype. Red lines are + and blue lines are −. The left side is the front and the right side is the back with the battery holder. I wanted to mention here that in my drawing the flap is longer as you can see, but when I tried it the long flap covered the LEDs when I folded it so I cut the top of the felt to make the flap shorter. The circuit is the same by the way. 
 
 ![Paper prototype](/assets/img/piece2-prototype.png)
 
