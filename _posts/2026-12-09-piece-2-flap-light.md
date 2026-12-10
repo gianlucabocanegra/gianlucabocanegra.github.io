@@ -27,7 +27,7 @@ This is my second piece for the Glow Kit I'm doing for my final project. It is a
 
 ## Paper prototype
 
-Here it is my paper prototype. Red lines are + and blue lines are −. The right side is the front and the left side is the back with the battery holder. 
+Here it is my paper prototype. Red lines are + and blue lines are −. The left side is the front and the right side is the back with the battery holder. 
 
 ![Paper prototype](/assets/img/piece2-prototype.png)
 
