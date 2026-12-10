@@ -43,7 +43,7 @@ Here the patches are not touching so the LEDs are off
 
 ![Flap Light off](/assets/img/piece2-off.jpg)
 
-And here they do touch with each other so the LEDs are on. I wanted to mention that I haven't sew the full flap yet so in the photo I have below I put the paper clip on the patch by hand, so when the flap folds down they touch the same way. 
+And here they do touch with each other so the LEDs are on.
 
 ![Flap Light on](/assets/img/piece2-on.jpg)
 
