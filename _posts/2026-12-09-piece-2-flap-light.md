@@ -41,11 +41,11 @@ Before sewing I made sure the circuit was working with the alligator clips. The 
 
 Here the patches are not touching so the LEDs are off
 
-![Flap Light off](/assets/img/piece2-off.jpg)
+![Flap Light off](/assets/img/piece2-offoff.jpg)
 
 And here they do touch with each other so the LEDs are on.
 
-![Flap Light on](/assets/img/piece2-on.jpg)
+![Flap Light on](/assets/img/piece2-onon.jpg)
 
 ## Code
 
