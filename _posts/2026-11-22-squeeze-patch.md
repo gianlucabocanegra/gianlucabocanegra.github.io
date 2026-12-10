@@ -1,15 +1,15 @@
 ---
 layout: post
 title: "Piece 1: Squeeze Patch"
-subtitle: My simplest piece from the Glow Kit
+subtitle: My simplest piece from my Glow Kit
 author: Gianluca Bocanegra
 ---
 
-For this piece I made a felt patch with an LED on it. When you squeeze the patch the light turns on. When you let go it turns off. There is no button. Your hand is the switch.
+For this piece what I did is a felt patch with an LED on it. The idea is that when you squeeze the patch the light turns on and when you let go it, it turns off. There is no button here, your hand is basically the switch.
 
-**Why I made it:** I wanted a light that you turn on with your hand without having to find a button. Just imagine walking in the dark and trying to locate that button when you’re holding some stuff in your hands or even wearing gloves or without looking at your bag. Finding a tiny button is annoying and hard. But the soft patch helps you locate it even with eyes on the street and pressing it with your whole hand. That is the reason I went for the patch instead of the button.
+**Why I made it:** What I wanted is a light that you turn on with your hand without having to find a button. Let's say you are walking in the dark and you are trying to locate that button when you are holding some stuff in your hands or even wearing gloves or without looking at your bag. Finding a tiny button is annoying and hard. But the soft patch will help you locate it even with eyes on the street and pressing it with your whole hand. This is the reason I went for the patch instead of the button.
 
-**How it works:** There are two small pieces of conductive fabric, one on each side of a folded piece of felt. When I squeeze they touch and the circuit closes so the LED lights up. It uses a coin cell battery, no code.
+**How it works:** There are two small pieces of conductive fabric, one on each side of a folded piece of felt. When I squeeze they touch and the circuit closes so the LED lights up. It uses a coin cell battery, I didn't use any code for this piece.
 
 ## Materials
 
@@ -25,7 +25,7 @@ For this piece I made a felt patch with an LED on it. When you squeeze the patch
 
 ## Paper prototype
 
-Paper prototype below. Red lines are + and blue lines are −. The prototype says red LED but I ended up using a blue one. 
+Here is my paper prototype. Red lines are + and blue lines are −. The prototype says red LED but I ended up using a blue one. 
 
 ![Paper prototype](/assets/img/squeeze-prototype.png)
 
@@ -37,18 +37,18 @@ Before sewing I tested it with alligator clips. Battery + goes to patch 1. Patch
 
 ## The finished piece
 
-Not squeezed so LED is off:
+Here the patches are not squeezed so LED is off:
 
 ![Squeeze Patch off](/assets/img/squeeze-off.jpg)
 
-Squeezed so LED is on:
+And here they are squeezed so LED is on:
 
 ![Squeeze Patch on](/assets/img/squeeze-on.jpg)
 
 ## 2 tips for my past self
 
 1. Test with alligator clips before you sew anything. Sewing takes a long time and it's better to know if the circuit works first
-2. Keep the + and − stitches far apart. If they touch the circuit shorts and the light won't work right
+2. To try and keep the + and − stitches far apart. If they touch the circuit shorts and the light won't work
 
 ## Sources
 
