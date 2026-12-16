@@ -39,9 +39,9 @@ This is the Flap Light. When I fold the flap down, a patch on the flap touches a
 
 This is the Glow Pouch. It has a LilyPad board, an LED, a buzzer, light sensor and a LiPo Battery. When the clip touches the patch the LED blinks and the buzzer beeps, and the beep changes with the light in the room, the brighter the room, the higher the sound. The idea behind this piece is that you can find your airpods or the key of your room by either the light or the sound. 
 
-What I'm most proud of is that I was able to learn and get better at sewing. I didn't know what was sewing, I didn't even know how to sew, and I'm proud that I made improvements every time I was sewing. I enjoyed it. 
+What I'm most proud of is that I was able to learn and get better at sewing. I didn't know anything about sewing, I didn't even know how to sew, and I'm proud that I made improvements every time I was sewing. I enjoyed it. 
 
-I think the hardest part was at the very beginning when I had a lot of problems sewing. I remember getting frustrated because some of my sewing homework didn't work won't work after putting 4 to 5 hours of effort, but practice makes perfect, so every time I would sew, I would get better. 
+I think the hardest part was at the very beginning when I had a lot of problems sewing. I remember getting frustrated because some of my sewing homework didn't work after putting 4 to 5 hours of effort, but practice makes perfect, so every time I would sew, I would get better. 
 
 The most important thing I learned is that a switch can be almost anything, even fabric and a paper clip. And to test before sewing because then it would be much harder to fix when you are sewing and you didn't test before. 
 
