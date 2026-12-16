@@ -5,11 +5,11 @@ subtitle: My most complex piece from my Glow Kit
 author: Gianluca Bocanegra
 ---
 
-For this piece I made a felt pouch with a LilyPad USB Plus on the felt. If you squeeze the pouch an LED will blink and a buzzer will beep too. The pitch of the buzzer will change with how bright it is around you. In bright light it sounds higher and in the dark it sounds lower.
+For this piece I made a felt pouch with a LilyPad USB Plus on the felt. While the clip touches the patch an LED will blink and a buzzer will beep too. The pitch of the buzzer will change with how bright it is around you. In bright light it sounds higher and in the dark it sounds lower.
 
-**Why I made it:** Let’s say you are digging around in your bag in the dark to try and find your keys or your earphones. It is not that easy when you can’t see anything and your hands are full. And with this pouch you just squeeze it and the light blinks and the buzzer beeps so you can find it by sight or by sound. The pitch is just a small bonus, what it does is that it tells you how bright it is where the pouch is without looking at it.
+**Why I made it:** Let’s say you are digging around in your bag in the dark to try and find your keys or your earphones. It is not that easy when you can’t see anything and your hands are full. And with this pouch you just touch the clip to the patch and the light blinks and the buzzer beeps so you can find it by sight or by sound. The pitch is just a small bonus, what it does is that it tells you how bright it is where the pouch is without looking at it.
 
-**How this works:** Two small pieces of conductive fabric act as a homemade switch. When I squeeze they touch and the board knows I'm pressing and then the code blinks the LED and makes the buzzer beep. The light sensor basically is telling the code how bright it is where I am, and the code uses that to change the pitch. All the negative (−) threads go around the edge of the pouch in one frame and I hid it under embroidery floss so it looks clean. This is the most complicated piece I have out of the 3 I’m doing because it has a microcontroller, a sensor, LED, buzzer, code.
+**How this works:** A conductive patch and a paper clip work as a homemade switch here. When the clip touches the patch the board knows I'm pressing and then the code blinks the LED and makes the buzzer beep. The light sensor basically is telling the code how bright it is where I am, and the code uses that to change the pitch. All the negative (−) threads go around the edge of the pouch in one frame and I hid it under embroidery floss so it looks clean. This is the most complicated piece I have out of the 3 I’m doing because it has a microcontroller, a sensor, LED, buzzer, code.
 
 ## Materials
 
@@ -18,7 +18,8 @@ For this piece I made a felt pouch with a LilyPad USB Plus on the felt. If you s
 - LilyPad light sensor
 - LilyPad buzzer
 - 1 white LED
-- 2 pieces of conductive fabric (homemade switch)
+- 1 piece of conductive fabric
+- 1 paper clip
 - Conductive thread
 - Embroidery floss
 - Regular thread and a needle
@@ -32,6 +33,9 @@ For this piece I made a felt pouch with a LilyPad USB Plus on the felt. If you s
 Here is my paper prototype. Red lines are + and blue lines are −. The pin map is on the right.
 
 ![Paper prototype](/assets/img/piece3-prototype.jpg)
+
+**What I changed from my prototype**
+In the paper prototype I did, I had two patches pressed together as the switch, but in the real piece I did, I used one patch and one paper clip because it was easier to sew and the contact is better. The pins and the code are the same by the way. 
 
 ## Alligator clip test
 
