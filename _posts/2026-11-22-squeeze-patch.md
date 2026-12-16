@@ -41,11 +41,11 @@ Before sewing I tested it with alligator clips. Battery + goes to patch 1. Patch
 
 ## The finished piece
 
-Here the patches are not squeezed so LED is off:
+Here the clip is not touching the patch so the LED is off
 
 ![Squeeze Patch off](/assets/img/squeeze-off.jpg)
 
-And here they are squeezed so LED is on:
+And here the clip does touch the patch so the LED is on
 
 ![Squeeze Patch on](/assets/img/squeeze-on.jpg)
 
