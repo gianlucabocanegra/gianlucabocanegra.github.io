@@ -29,6 +29,9 @@ Here is my paper prototype. Red lines are + and blue lines are −. The prototyp
 
 ![Paper prototype](/assets/img/squeeze-prototype.png)
 
+**What I changed from my prototype**
+When I did my paper prototype I drew two patches that you squeeze and make them touch with each other. When I did the piece, I used one patch and a paper clip instead. I wanted to have something different that would do the same job, and also the clip makes a better contact. The circuit is the same by the way. 
+
 ## Alligator clip test
 
 Before sewing I tested it with alligator clips. Battery + goes to patch 1. Patch 2 goes to the LED +. The LED − goes back to battery-. When I squeezed the patches together the LED turned on.
