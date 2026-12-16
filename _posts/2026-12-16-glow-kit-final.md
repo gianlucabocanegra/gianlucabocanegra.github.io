@@ -7,7 +7,7 @@ author: Gianluca Bocanegra
 
 ## Glow Kit
 
-**It has soft switches that turn on a light and you don't need a button, which is what I was looking for**
+**It has soft switches that turn on a light and you don't need a button, which is what I was looking for.**
 
 The Glow Kit I wanted to do for my final project has 3 pieces: the Squeeze Patch, the Flap Light and the Glow Pouch. Each of them is made of felt, conductive fabric and a few small parts that I'll mention below. Each one lights up or beeps when you touch it, fold it or squeeze it. 
 
