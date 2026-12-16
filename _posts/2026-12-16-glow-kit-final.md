@@ -47,9 +47,9 @@ The most important thing I learned is that a switch can be almost anything, even
 
 ### The three pieces
 
-- [Piece 1: Squeeze Patch]([link to your Piece 1 post])
-- [Piece 2: Flap Light]([link to your Piece 2 post])
-- [Piece 3: Glow Pouch]([link to your Piece 3 post])
+- [Piece 1: Squeeze Patch](https://gianlucabocanegra.github.io/2026-11-22-squeeze-patch/)
+- [Piece 2: Flap Light](https://gianlucabocanegra.github.io/2026-12-09-piece-2-flap-light/)
+- [Piece 3: Glow Pouch](https://gianlucabocanegra.github.io/2026-12-01-piece-3-glow-pouch/)
 
 ### Code
 
