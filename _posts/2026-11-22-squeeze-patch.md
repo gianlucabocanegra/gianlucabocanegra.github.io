@@ -5,16 +5,17 @@ subtitle: My simplest piece from my Glow Kit
 author: Gianluca Bocanegra
 ---
 
-For this piece what I did is a felt patch with an LED on it. The idea is that when you squeeze the patch the light turns on and when you let go it, it turns off. There is no button here, your hand is basically the switch.
+For this piece what I did is a felt patch with an LED on it. The idea is that when you touch the patch with a metal clip the light turns on and when you let go it it turns off. There is no button here, your hand is basically the switch.
 
 **Why I made it:** What I wanted is a light that you turn on with your hand without having to find a button. Let's say you are walking in the dark and you are trying to locate that button when you are holding some stuff in your hands or even wearing gloves or without looking at your bag. Finding a tiny button is annoying and hard. But the soft patch will help you locate it even with eyes on the street and pressing it with your whole hand. This is the reason I went for the patch instead of the button.
 
-**How it works:** There are two small pieces of conductive fabric, one on each side of a folded piece of felt. When I squeeze they touch and the circuit closes so the LED lights up. It uses a coin cell battery, I didn't use any code for this piece.
+**How it works:** There is one patch and a paper clip sewn on the felt. When the clip touches the patch the circuit closes and the LED lights up. It has a coin cell battery at the back. I didn't use any code for this piece.
 
 ## Materials
 
 - Felt
-- 2 pieces of conductive fabric
+- 1 piece of conductive fabric
+- 1 paper clip
 - Conductive thread
 - Regular thread and a needle
 - 1 blue LED
