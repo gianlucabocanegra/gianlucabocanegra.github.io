@@ -7,7 +7,7 @@ author: Gianluca Bocanegra
 
 ## Glow Kit
 
-**It has soft switches that turn on a light and you don't need a button, which is what I was looking for.**
+**It has soft switches that turn on a light so you don't need a button, which is what I was looking for.**
 
 The Glow Kit I wanted to do for my final project has 3 pieces: the Squeeze Patch, the Flap Light and the Glow Pouch. Each of them is made of felt, conductive fabric and a few small parts that I'll mention below. Each one lights up or beeps when you touch it, fold it or squeeze it. 
 
@@ -35,13 +35,13 @@ I wanted to solve a simple problem I've been facing since my freshman year. I st
 
 This is the Squeeze Patch. It has a soft patch and a metal clip, so when the clip touches the patch, the circuit closes and the LED lights up, and when I let it go it turns off. There is no code, just a coin cell at the back. With this, you can be able to find your airpods or the key of your room by just squeezing the patch with the paper clip, there is no need to find a button in the dark. 
 
-This is the Flap Light. When I fold the flap down, a patch on the flap touches a paper clip on the base and both LEDs turn on, and when I open it, they go off. The idea here is that when I cross the road from Middle Path to Wiggins Coffee, I would wear this piece on one of my backpack shoulder straps and when I'm about the cross the road, I'll fold it down and make the LEDs light up, so that the cars can see me. 
+This is the Flap Light. When I fold the flap down, a patch on the flap touches a paper clip on the base and both LEDs turn on, and when I open it, they go off. The idea here is that when I cross the road from Middle Path to Wiggins Coffee, I would wear this piece on one of my backpack shoulder straps and when I'm about to cross the road, I'll fold it down and make the LEDs light up, so that the cars can see me. 
 
-This is the Glow Pouch. It has a LilyPad board, an LED, a buzzer, light sensor and a Lipo Battery. When the clip touches the patch the LED blinks and the buzzer beeps, and the beep changes with the light in the room, the brighter the room, the higher the sound. The idea behind this piece is that you can find your airpods or the key of your room by either the light or the sound. 
+This is the Glow Pouch. It has a LilyPad board, an LED, a buzzer, light sensor and a LiPo Battery. When the clip touches the patch the LED blinks and the buzzer beeps, and the beep changes with the light in the room, the brighter the room, the higher the sound. The idea behind this piece is that you can find your airpods or the key of your room by either the light or the sound. 
 
-What I'm most proud of is that I was able to learn and get better at sewing. I didn't know sewing at all, I didn't even know what was sewing, and I'm proud that I made improvements every time I was sewing. I enjoyed it. 
+What I'm most proud of is that I was able to learn and get better at sewing. I didn't know what was sewing, I didn't even know how to sew, and I'm proud that I made improvements every time I was sewing. I enjoyed it. 
 
-I think the hardest part was at the very beginning when I had a lot of problems sewing. I remember getting frustrated because some of my sewing homework won't work after putting 4 to 5 hours of effort, but practice makes perfect, so every time I would sew, I would get better. 
+I think the hardest part was at the very beginning when I had a lot of problems sewing. I remember getting frustrated because some of my sewing homework didn't work won't work after putting 4 to 5 hours of effort, but practice makes perfect, so every time I would sew, I would get better. 
 
 The most important thing I learned is that a switch can be almost anything, even fabric and a paper clip. And to test before sewing because then it would be much harder to fix when you are sewing and you didn't test before. 
 
