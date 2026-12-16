@@ -9,7 +9,7 @@ For this piece I made a felt pouch with a LilyPad USB Plus on the felt. While th
 
 **Why I made it:** Let’s say you are digging around in your bag in the dark to try and find your keys or your earphones. It is not that easy when you can’t see anything and your hands are full. And with this pouch you just touch the clip to the patch and the light blinks and the buzzer beeps so you can find it by sight or by sound. The pitch is just a small bonus, what it does is that it tells you how bright it is where the pouch is without looking at it.
 
-**How this works:** A conductive patch and a paper clip work as a homemade switch here. When the clip touches the patch the board knows I'm pressing and then the code blinks the LED and makes the buzzer beep. The light sensor basically is telling the code how bright it is where I am, and the code uses that to change the pitch. All the negative (−) threads go around the edge of the pouch in one frame and I hid it under embroidery floss so it looks clean. This is the most complicated piece I have out of the 3 I’m doing because it has a microcontroller, a sensor, LED, buzzer, code.
+**How this works:** A conductive patch and a paper clip work as a homemade switch here. When the clip touches the patch the board knows the clip is touching and then the code blinks the LED and makes the buzzer beep. The light sensor basically is telling the code how bright it is where I am, and the code uses that to change the pitch. All the negative (−) threads go around the edge of the pouch in one frame and I hid it under embroidery floss so it looks clean. This is the most complicated piece I have out of the 3 I’m doing because it has a microcontroller, a sensor, LED, buzzer, code.
 
 ## Materials
 
@@ -52,17 +52,17 @@ When I squeezed the patches the LED was blinking and the buzzer was beeping.
 
 ## The finished piece
 
-Here they squeezed so the LED is off and the buzzer is in silent:
+Here the clip is not touching the patch so the LED is off and the buzzer is in silent
 
 ![Glow Pouch off](/assets/img/piece3-off.jpg)
 
-And here it is squeezed so the LED is blinking and the buzzer was beeping:
+And here the clip does touch the patch so the LED is blinking and the buzzer is beeping
 
 ![Glow Pouch on](/assets/img/piece3-on.jpg)
 
 ## Code
 
-My code is in moodle. It checks the light sensor then checks the switch on A3. If I'm squeezing it makes the buzzer beep with a pitch based on the light and blinks the LED. If I'm not squeezing everything is off.
+My code is in moodle. It checks the light sensor then checks the switch on A3. If the clip touches the patch the buzzer beep with a pitch based on the light and blinks the LED. If they are not touching everything is off.
 
 ## 2 tips for my past self
 
