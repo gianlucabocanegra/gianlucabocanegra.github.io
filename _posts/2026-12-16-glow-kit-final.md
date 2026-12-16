@@ -25,7 +25,7 @@ And I learned about myself that I enjoy more the coding side of things than sewi
 
 ### Summary image
 
-![Glow Kit summary](/assets/img/glow-kit-handout1.png)
+![Glow Kit summary](/assets/img/glow-kit-handout.png)
 
 ### My pitch
 
