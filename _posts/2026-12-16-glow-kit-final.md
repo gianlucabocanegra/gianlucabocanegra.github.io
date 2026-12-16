@@ -57,4 +57,4 @@ I don't have code for piece 1 and 2, the only one that has code is Piece 3 (Glow
 
 ### Sources
 
-- Course materials and the LilyPad parts guide from COMP 103.
+- Course materials and the LilyPad parts guide from the class.
